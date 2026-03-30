@@ -1,23 +1,11 @@
-export function validAnagram(first: string, second: string): boolean {
-  if (first.length !== second.length) {
-    return false
-  }
-
-  const counts = new Map<string, number>()
-
-  for (const char of first) {
-    counts.set(char, (counts.get(char) ?? 0) + 1)
-  }
-
-  for (const char of second) {
-    const count = counts.get(char)
-
-    if (!count) {
-      return false
-    }
-
-    counts.set(char, count - 1)
-  }
-
-  return true
-}
+/**
+ * 给定两个字符串 first 和 second，判断它们是否互为字母异位词：
+ * - 两个字符串长度必须相同
+ * - 每个字符出现的次数也必须完全一致
+ * - 满足以上条件返回 true，否则返回 false
+ *
+ * 例如：
+ * validAnagram("listen", "silent") // true
+ * validAnagram("hello", "world") // false
+ */
+export function validAnagram(first: string, second: string): boolean {}

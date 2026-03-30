@@ -1,27 +1,13 @@
-export function mergeSortedArrays(first: number[], second: number[]): number[] {
-  const merged: number[] = []
-  let firstIndex = 0
-  let secondIndex = 0
-
-  while (firstIndex < first.length && secondIndex < second.length) {
-    if (first[firstIndex] <= second[secondIndex]) {
-      merged.push(first[firstIndex])
-      firstIndex += 1
-    } else {
-      merged.push(second[secondIndex])
-      secondIndex += 1
-    }
-  }
-
-  while (firstIndex < first.length) {
-    merged.push(first[firstIndex])
-    firstIndex += 1
-  }
-
-  while (secondIndex < second.length) {
-    merged.push(second[secondIndex])
-    secondIndex += 1
-  }
-
-  return merged
-}
+/**
+ * 给定两个已经按升序排列的整数数组 first 和 second，要求将它们合并成一个新的升序数组：
+ * - 结果数组中应包含两个数组的所有元素
+ * - 合并后仍然保持升序
+ *
+ * 例如：
+ * mergeSortedArrays([1, 3, 5], [2, 4, 6]) // [1, 2, 3, 4, 5, 6]
+ * mergeSortedArrays([1, 2], []) // [1, 2]
+ */
+export function mergeSortedArrays(
+  first: number[],
+  second: number[],
+): number[] {}

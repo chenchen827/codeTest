@@ -1,11 +1,10 @@
-export function maxSubarray(nums: number[]): number {
-  let currentMax = nums[0]
-  let bestMax = nums[0]
-
-  for (let index = 1; index < nums.length; index += 1) {
-    currentMax = Math.max(nums[index], currentMax + nums[index])
-    bestMax = Math.max(bestMax, currentMax)
-  }
-
-  return bestMax
-}
+/**
+ * 给定一个整数数组 nums，要求找出和最大的连续子数组，并返回这个最大和：
+ * - 子数组必须是连续的一段
+ * - 返回的是这段连续子数组的元素和
+ *
+ * 例如：
+ * maxSubarray([-2, 1, -3, 4, -1, 2, 1, -5, 4]) // 6
+ * 因为最大连续子数组是 [4, -1, 2, 1]
+ */
+export function maxSubarray(nums: number[]): number {}
